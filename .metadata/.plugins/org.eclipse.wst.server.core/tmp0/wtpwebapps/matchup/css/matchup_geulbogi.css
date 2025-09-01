@@ -1,0 +1,183 @@
+@charset "utf-8";
+
+html.header,main,h1,h2,h3,h4,h5,h6,div,table,caption,tbody,thead,tfoot,tr,th,td,ul,
+ol,li,dl,dt,dd,form,fieldset,label,input,button,span,b,strong,em,i,textarea,select{
+    margin: 0; padding: 0; font-size: 16px; font-weight: normal; font-style: normal;
+     color: #333; font-family: "NanumSquare" ; box-sizing: border-box;
+}
+ul,ol,li{
+	list-style: none;
+}
+
+a:hover, a:visited, a:active, a:link{
+	text-decoration: none; color: #333;
+}
+a{
+	display: block;
+}
+.clear::after,ul::after,ol::after{
+	display: block; content: ""; clear: both;
+}
+.hidden{
+	width: 1px; height: 1px; position: absolute; left:-1000px; top:-1000px; overflow: hidden;
+}
+
+
+body {
+    background-color: #f7f7f7;
+}
+
+/*헤더*/
+.top{
+	width: 1000px; height:80px; margin: auto; 
+	border-bottom: 1px solid black;
+	border-top: 1px solid black;
+}
+
+.top h1{
+	float: left; margin-right: 150px; 
+	width: 80px; height: 80px;
+}
+
+
+.top h1 a{
+	float: left;width: 80px; height: 80px;
+}
+
+.top .menu{
+	float:left;width:290px; height: 80px;
+}
+
+.top>div>ul>li{
+	float:left; margin-right:20px;  margin-top: 25px;
+}
+
+.top .user form{
+	width: 300px; height:80px; float: left;
+}
+
+.top .user input{
+	float: left; border: 1px solid #cecbcb; border-radius: 5px; 
+	margin-top: 23px; margin-right: 10px; padding:2px;
+}
+
+.top .user img{
+	position:absolute;
+	float:left;
+	margin-top:31px;
+	margin-left:32px;
+	width:17px;
+	height:15px;
+}
+
+.top .search{
+	width:250px;
+	margin-left:25px;
+}
+
+.top .login{
+	float:right;  padding: 30px 0;  
+	width: 150px; height: 80px; margin-top: -6px;
+} 
+
+/* .top .login a{ background-color: #ddd; color:rgb(68, 68, 68); border: 1px solid #ddd; border-radius: 5px;
+font-weight: bold;} */
+
+.top .login .loginbtn{
+	float: left; 
+    /*width: 45px; height: 24px;*/ 
+    margin-right: 20px;
+    margin-top:-2px;
+    padding: 2px 3px;
+    background-color: #FEFCF9;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* #f7f7f7 */
+}
+.top .login .gayip{
+	float: left; 
+    /*width: 60px; height: 24px;*/
+    /* margin-left: 0.5rem; */
+    padding: 2px 3px;
+    margin-top:-2px;
+    background-color: #FEFCF9;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+} 
+
+/*메인*/
+
+#main{
+	width:1000px;
+	margin:0 auto;
+}
+
+.date{
+    width: 1000px;
+    height:60px;
+    
+}
+
+.date ul{
+    display: inline-block;
+    margin: 20px 200px;
+}
+
+.date ul li{
+    float: left;
+    margin-right: 20px;
+    border: 1px solid black;
+    padding: 2px 3px;
+    background-color: #FEFCF9;
+    border-radius: 5px;
+    color:black;
+}
+
+.date button{
+    width: 30px;
+    border: none;
+    padding: none;
+    background: #FEFCF9;
+}
+
+.gaesipan ul{
+    display: inline-block;
+    margin: auto;
+    margin-left: 210px;
+}
+
+.gaesipan ul li{
+    text-align: center;
+    width: 500px;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    
+}
+
+.time{
+    float: left;
+    margin:0;
+    font-weight: bold;
+    
+}
+
+.jogun ul{
+	width:1000px;
+	margin-left:220px;
+}
+.jogun ul li{
+	float:left;
+	margin-right:20px;
+}
+
+.jogun select{
+	border:1px solid black;
+	border-radius: 5px;
+	background:#FEFCF9;
+}

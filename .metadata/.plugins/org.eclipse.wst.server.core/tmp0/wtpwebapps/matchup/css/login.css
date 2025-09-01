@@ -1,0 +1,100 @@
+@charset "UTF-8";
+
+            body{
+                background-color: #f7f7f7;
+                font-family: 'Noto Sans KR', sans-serif;
+                color: #333;
+                margin: 0;
+                padding: 0;
+            }
+
+            .logindiv h1{
+                text-align: center;
+                color:black;
+                margin-top: 32px; 
+            }
+
+            form{
+                max-width: 480px;
+                text-align: center;
+                background-color: #fff;
+                margin: 32px auto;
+                padding: 40px;
+                border-radius: 5px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            }
+
+            form input{
+                flex: 1;
+                padding: 12px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            
+            .idinput{
+                display: flex;
+                text-align: center;
+                margin-bottom:20px;
+            }
+
+            .pwinput{
+                display: flex;
+                text-align: center;
+                margin-bottom:30px;
+            }
+
+
+            .submit{
+                width: 90px;
+                height: 45px;
+                background-color: black;
+                color:white;            
+            }
+
+            .labelid {
+                font-size:16px;
+                display: inline-block;
+                font-weight: bold;
+                width: 45px;
+                margin-right: 40px;
+                margin-top :8px;
+
+            }
+
+            .labelpw {
+                font-size:16px;
+                display: inline-block;
+                font-weight: bold;
+                width: 60px;
+                margin-right: 25px;
+                margin-top :7px;
+            }
+
+            .top{
+                width: 1000px; height:78px; margin: auto; border-bottom: 1px solid black;
+                border-top: 1px solid black; margin-top:8px;
+                
+            }
+
+            .top h1:first-child{
+                display: inline-block;
+                width:80px;
+                height: 80px;
+                margin-top:0px;
+            }
+
+            .top h1 a{
+                display: inline-block;
+                width:80px;
+                height: 80px;
+            }
+
+            .top .title{
+                display: inline-block;
+                text-align: center;
+                margin: auto;
+                position: absolute;
+                margin-top: 15px;
+                margin-left: 370px;
+                width: 100px;
+            }

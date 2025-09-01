@@ -1,0 +1,7 @@
+INDEX VERSION 1.134
+C:\JSP\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1962460881.index
+\matchup\src\main\java
+C:\JSP\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2512787051.index
+\study23\src\main\java
+C:\JSP\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2817182002.index
+\study29\src\main\java

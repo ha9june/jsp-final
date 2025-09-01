@@ -1,0 +1,80 @@
+@charset "utf-8";
+
+html.header,main,h2,h3,h4,h5,h6,div,table,caption,tbody,thead,tfoot,tr,th,td,ul,
+ol,li,dl,dt,dd,form,fieldset,label,input,button,span,b,strong,em,i,textarea,select{
+    margin: 0; padding: 0; font-size: 16px; font-weight: normal; font-style: normal;
+     color: #333; font-family: "NanumSquare" ; box-sizing: border-box;
+}
+ul,ol,li{
+	list-style: none;
+}
+
+a:hover, a:visited, a:active, a:link{
+	text-decoration: none; color: #333;
+}
+a{
+	display: block;
+}
+.clear::after,ul::after,ol::after{
+	display: block; content: ""; clear: both;
+}
+.hidden{
+	width: 1px; height: 1px; position: absolute; left:-1000px; top:-1000px; overflow: hidden;
+}
+
+
+body {
+    background-color: #f7f7f7;
+}
+
+/*헤더*/
+	    .top{
+	        width: 1000px; height:78px; margin: auto; border-bottom: 1px solid black;
+	        border-top: 1px solid black; margin-top:8px;
+	                
+	    }
+	
+	    .top h1:first-child{
+	        display: inline-block;
+	        width:80px;
+	        height: 80px;
+	        margin-top:0px;
+	        
+	    }
+	
+	    .top h1 a{
+	        display: inline-block;
+	        width:80px;
+	        height: 80px;
+	     }
+	
+	    .top .title{
+	        display: inline-block;
+	        text-align: center;
+	        margin: auto;
+	        position: absolute;
+	        margin-top: 15px;
+	        margin-left: 349px;
+	        width: 150px;
+	        
+	    }
+#main{
+	width:1000px;
+	margin: 10px auto;
+	
+}
+
+#main h1{
+	margin: 50px auto;
+	text-align:center;
+	color:orange;
+}
+
+#main a{
+	width:110px;
+	border:1px solid black;
+	background: black;
+	color:white;
+	border-radius:5px;
+	padding: 15px 20px;
+}
